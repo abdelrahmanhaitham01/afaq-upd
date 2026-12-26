@@ -1,0 +1,77 @@
+{
+  "manifest_version": 3,
+  "name": "Afaq Downloader",
+  "short_name": "Afaq",
+  "version": "3.4.3",
+  "description": "Download any video from any site with Afaq Downloader: a button on every video, real qualities and sizes, playlists and channels.",
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "action": {
+    "default_title": "Afaq Downloader",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png",
+      "48": "icons/48.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "storage",
+    "alarms",
+    "cookies",
+    "nativeMessaging",
+    "activeTab",
+    "contextMenus",
+    "webRequest",
+    "tabs",
+    "downloads"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": true
+    },
+    {
+      "matches": [
+        "https://www.youtube.com/*",
+        "https://m.youtube.com/*",
+        "https://music.youtube.com/*"
+      ],
+      "js": [
+        "ytpage.js"
+      ],
+      "run_at": "document_idle",
+      "world": "MAIN"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "icons/32.png",
+        "icons/48.png",
+        "icons/128.png"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ],
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAuuJqbHxP6XzWCSWKmhU242VFaQQ3qYmue26pg0ry+qKIxKK+/dWutDfb162Wrm/ta5/LUJaV460RK+FLvGshW++DmsaDK4Ki7WDPqcmStL27tVZaeZ+IAhO9ZZvUblW8yx5X05wPyJnXGsW2oq+8LXcC/XziS2XRu+fTCRw6fh32JyNfgTTmLZtayioNbJqqhk9ugQ6rqkfQAlJpGO3rWnICIc3m34mUxVB9JzcsP737uDDOzPEaxwX9EK2RwMIeumlXfoF8Ejm4IPWrWym8MjscGXregdl5ToLb9NmoRcMAveXrWKWQKJeUrSJaQ/2cluBkksRMJuVpqjcGD6q62wIDAQAB"
+}

@@ -1,0 +1,17 @@
+*{box-sizing:border-box;font-family:"Segoe UI","Cairo","Tajawal",system-ui,sans-serif}
+body{margin:0;width:340px;background:#0f1120;color:#eef0ff;font-size:13.5px}
+header{display:flex;align-items:center;gap:8px;padding:14px 16px;background:linear-gradient(135deg,rgba(124,92,255,.35),rgba(25,211,197,.18))}
+header b{font-size:15px}header span{color:#98a0c4}
+#dot{margin-inline-start:auto;width:10px;height:10px;border-radius:50%;background:#ff5d73;box-shadow:0 0 10px currentColor;color:#ff5d73}
+#dot.on{background:#2ee59d;color:#2ee59d}
+main{padding:14px 16px 16px;display:flex;flex-direction:column;gap:10px}
+input{width:100%;padding:11px 12px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:rgba(0,0,0,.3);color:#fff;outline:none;direction:ltr}
+input:focus{border-color:#2f7bff}
+button{padding:11px;border:0;border-radius:12px;cursor:pointer;color:#fff;font-weight:700;background:linear-gradient(135deg,#2f7bff,#19d3e8);transition:transform .2s}
+button:hover{transform:translateY(-1px)}button.s{background:rgba(255,255,255,.08);font-weight:500}
+.t{padding:9px 10px;border-radius:12px;background:rgba(255,255,255,.05)}
+.t div{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.t small{color:#98a0c4}
+.bar{height:5px;background:rgba(255,255,255,.08);border-radius:9px;margin-top:6px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#2f7bff,#19d3e8)}
+.m{color:#98a0c4;text-align:center;padding:10px 0}
+.lb{color:#98a0c4;font-size:12px;margin-top:4px}.med{cursor:pointer}.med:hover{background:rgba(47,123,255,.18)}.m small{opacity:.8}
